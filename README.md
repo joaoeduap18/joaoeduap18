@@ -1,7 +1,7 @@
 <h1 align="center">👋 Olá, eu sou o João Eduardo</h1>
 
 <p align="center">
-<b>🤖 Estagiário em Engenharia de IA</b><br>
+<b>Meu Perfil</b><br>
 🎓 Engenharia de Software · ⚙️ Automação de processos · 🧠 IA aplicada
 </p>
 
@@ -17,8 +17,6 @@
 Sou formado em **Análise e Desenvolvimento de Sistemas (FACINT)** e curso **Engenharia de Software (UNIGRAN)**. Venho de suporte e implantação de sistemas ERP, onde aprendi a resolver problemas reais, atender usuários, treinar equipes e implantar sistemas. Hoje direciono minha carreira para **programação, banco de dados e inteligência artificial**, sempre atrás de soluções eficientes e bem estruturadas.
 
 ## 💼 O que faço hoje
-
-Como estagiário de Engenharia de IA na **e-Core**, consultoria brasileira de tecnologia com parcerias com Atlassian, AWS e Postman:
 
 - 🔍 Identifico oportunidades de melhoria e analiso fluxos de trabalho existentes
 - 🤖 Desenvolvo automações e soluções de IA que eliminam tarefas repetitivas e reduzem o tempo de execução
